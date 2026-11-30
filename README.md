@@ -24,7 +24,7 @@ My design background shapes how I build. I care about **clarity, structure and t
 |:-:|---|---|---|
 | 01 | [**AI GrowthHub**](https://github.com/faryal-shahzad/ai-growthhub) | Lead qualification and proposal workflow. Agents score leads, draft a proposal, critique and revise it, and a human approves before anything goes out. | TypeScript · LLM agents |
 | 02 | [**CertiAI**](https://github.com/faryal-shahzad/certiai-certificate-verification) | AI-assisted certificate verification workflow prototype. | HTML · CSS · JavaScript |
-| 03 | **TruckFlow AI** | Multi-agent dispatch prototype: five AI agents take a truck from available to a booked, documented load, with a human approving each key step. | TypeScript · Next.js · React · Tailwind |
+| 03 | [**TruckFlow AI**](https://github.com/faryal-shahzad/truckflow-ai) | Multi-agent dispatch prototype: five AI agents take a truck from available to a booked, documented load, with a human approving each key step. | TypeScript · Next.js · React · Tailwind |
 | 04 | **n8n Job Finder** | Automation that collects job listings, uses AI to filter and score them, and sends me the best matches. | n8n · LLM API |
 
 ### `currently`
